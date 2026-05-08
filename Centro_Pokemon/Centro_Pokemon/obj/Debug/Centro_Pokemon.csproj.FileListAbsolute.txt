@@ -1,0 +1,7 @@
+C:\Users\laura.rlcelestino\Documents\Centro_Pokemon\Centro_Pokemon\Centro_Pokemon\bin\Debug\Centro_Pokemon.exe.config
+C:\Users\laura.rlcelestino\Documents\Centro_Pokemon\Centro_Pokemon\Centro_Pokemon\bin\Debug\Centro_Pokemon.exe
+C:\Users\laura.rlcelestino\Documents\Centro_Pokemon\Centro_Pokemon\Centro_Pokemon\bin\Debug\Centro_Pokemon.pdb
+C:\Users\laura.rlcelestino\Documents\Centro_Pokemon\Centro_Pokemon\Centro_Pokemon\obj\Debug\Centro_Pokemon.csproj.AssemblyReference.cache
+C:\Users\laura.rlcelestino\Documents\Centro_Pokemon\Centro_Pokemon\Centro_Pokemon\obj\Debug\Centro_Pokemon.csproj.CoreCompileInputs.cache
+C:\Users\laura.rlcelestino\Documents\Centro_Pokemon\Centro_Pokemon\Centro_Pokemon\obj\Debug\Centro_Pokemon.exe
+C:\Users\laura.rlcelestino\Documents\Centro_Pokemon\Centro_Pokemon\Centro_Pokemon\obj\Debug\Centro_Pokemon.pdb
